@@ -1,6 +1,6 @@
 # Python Data Analysis Assignment 2: Data Visualization
 
-This project analyzes Seaborn's built-in `taxis` dataset and creates visualizations with Pandas, Matplotlib, and Seaborn. The complete assignment solution is in [`assignment2_answers.py`](assignment2_answers.py).
+This project analyzes Seaborn's built-in `taxis` dataset and creates visualizations with Pandas, Matplotlib, and Seaborn. 
 
 ## Requirements
 
@@ -43,16 +43,3 @@ The script creates these ten charts:
 8. Heatmap of correlations among distance, fare, tip, tolls, and total.
 9. Pair plot of distance, fare, tip, and total, colored by pickup zone. The data is sampled to at most 1,500 rows to keep the chart manageable.
 10. Violin plot of fare by payment method.
-
-## Project files
-
-```text
-.
-├── assignment2_answers.py
-└── README.md
-```
-
-## Notes
-
-- Chart image files are written to `plots/` when the script runs.
-- The source dataset is loaded with `seaborn.load_dataset("taxis")` rather than stored in this repository.
